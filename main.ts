@@ -6,6 +6,9 @@
 // the only witness to the speaker's punctuality with it. Every late excuse
 // blames traffic; this one stages a small murder mystery instead, and the
 // victim was the only character who could have cleared the defendant's name.
+// The joke lands because it is told deadpan, like a police report: no
+// pleading, no over-explaining — just an alibi that is impossible to refute
+// precisely because the one piece of corroborating evidence no longer exists.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

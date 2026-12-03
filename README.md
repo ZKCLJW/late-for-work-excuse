@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > My alarm clock died in the night — the only witness to my punctuality, gone before it could testify.
 
-An excuse built like a courtroom problem: the device is dead, the alibi is airtight, and the one witness who could confirm the speaker ever wakes up on time is conveniently unavailable for questioning.
+An excuse built like a courtroom problem: the device is dead, the alibi is airtight, and the one witness who could confirm the speaker ever wakes up on time is conveniently unavailable for questioning. It works as an excuse for the same reason it works as a joke — it never asks to be believed, only to be impossible to disprove.
 
 ## Run it
 
