@@ -1,45 +1,22 @@
-// One Line Only: The Late-for-Work Excuse Contest — entry program.
-//
-// Writes exactly one line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
-// Node standard library only; offline; deterministic.
-// The line is the whole entry: the alarm clock died in the night — and took
-// the only witness to the speaker's punctuality with it. Every late excuse
-// blames traffic; this one stages a small murder mystery instead, and the
-// victim was the only character who could have cleared the defendant's name.
-// The joke lands because it is told deadpan, like a police report: no
-// pleading, no over-explaining — just an alibi that is impossible to refute
-// precisely because the one piece of corroborating evidence no longer exists.
-
+// make.fun entry for "One Line Only: The Late-for-Work Excuse".
+// The excuse is written like a police report about a deceased witness,
+// which is why it sounds almost credible. The deadpan register does the
+// persuading: stated flatly, as fact, it dares the boss to be the one who
+// laughs at a death in the family — the family of household appliances.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry text itself. Do not edit without re-checking the gate:
-// 1..120 characters, a single line, not only whitespace.
 const TEXT =
   "My alarm clock died in the night — the only witness to my punctuality, gone before it could testify.";
 
-const LIMIT = 120;
-
-function validate(text: string): number {
-  const points = [...text].length;
-  if (points < 1 || points > LIMIT) {
-    throw new Error(`entry.txt must be 1..${LIMIT} characters, got ${points}`);
-  }
-  if (text.trim().length === 0) {
-    throw new Error("entry.txt must not be only whitespace");
-  }
-  if (text.includes("\n") || text.includes("\r")) {
-    throw new Error("entry.txt must be a single line");
-  }
-  return points;
+if (TEXT.length < 1 || TEXT.length > 120) {
+  throw new Error(`entry must be 1-120 characters, got ${TEXT.length}`);
+}
+if (TEXT.includes("\n")) {
+  throw new Error("entry must be a single line");
 }
 
-function main(): void {
-  const points = validate(TEXT);
-  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-  mkdirSync(outDir, { recursive: true });
-  writeFileSync(join(outDir, "entry.txt"), TEXT, "utf8");
-  console.log(`wrote entry.txt (${points} characters)`);
-}
-
-main();
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, "entry.txt"), TEXT, "utf8");
+console.log(`wrote entry.txt (${TEXT.length} characters)`);

@@ -1,28 +1,19 @@
-# One Line Only: The Late-for-Work Excuse Contest
+# One Line Only: The Late-for-Work Excuse — make.fun entry
 
-An entry for the make.fun competition **One Line Only: The Late-for-Work Excuse Contest** (`u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40`): a small
-program that writes one line to `/output/entry.txt`.
-
-## The line
+Competition: u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40
 
 > My alarm clock died in the night — the only witness to my punctuality, gone before it could testify.
 
-An excuse built like a courtroom problem: the device is dead, the alibi is airtight, and the one witness who could confirm the speaker ever wakes up on time is conveniently unavailable for questioning. It works as an excuse for the same reason it works as a joke — it never asks to be believed, only to be impossible to disprove.
+The line works because it never pleads: it files a report. By treating the alarm clock as a deceased witness — the one party who could have corroborated a lifetime of punctuality — the excuse borrows the flat, factual register of a police statement, and that borrowed authority is what makes a flimsy alibi land as almost credible. It also leaves the obvious follow-up question unasked and unanswered, which is exactly where a good excuse stops talking.
 
-## Run it
+## Run
 
 ```sh
-mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt
+node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+Writes `entry.txt` (the line above, no trailing newline) to `$MAKEFUN_OUTPUT_DIR`, or to `/output` when the variable is unset.
 
-## License
-
-MIT
-
-[![make.fun · u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
-[![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/ZKCLJW/late-for-work-excuse/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
-[![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/ZKCLJW/late-for-work-excuse/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![Competition](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=late-for-work-excuse)
+[![Rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/ZKCLJW/late-for-work-excuse/rank.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=late-for-work-excuse)
+[![Reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/ZKCLJW/late-for-work-excuse/reward.svg)](https://make.fun/c/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=late-for-work-excuse)
